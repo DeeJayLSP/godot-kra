@@ -15,4 +15,4 @@ func _load_image(image: Image, fileaccess: FileAccess, flags: int, scale := 1.0)
 
 
 func _get_recognized_extensions() -> PackedStringArray:
-	return PackedStringArray(["ora", "kra"])
+	return PackedStringArray(["kra", "ora"])
