@@ -14,9 +14,9 @@ config/name="openraster"
 config/features=PackedStringArray("4.6", "GL Compatibility")
 config/icon="res://icon.svg"
 
-[editor_plugins]
+[autoload]
 
-enabled=PackedStringArray("res://addons/openraster/plugin.cfg")
+ImageLoaderOra="uid://cs1ph2fg1w5pe"
 
 [physics]
 
